@@ -1,0 +1,82 @@
+nav {
+    background-color: sandybrown;
+    padding: 20px;
+    margin: 20px;
+    border: 3px solid black;
+}
+.encabezado {
+    background-color: thistle;
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid black;
+}
+body {
+    background-color: gray;
+    padding: 20px;
+}
+main{
+    background-color: coral;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.destino1 {
+    background-color:  orange;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.Pie {
+    background-color: thistle;
+    padding: 20px;
+    margin: 20px;
+    border: 5px solid black;
+}
+.introduccion {
+    background-color: antiquewhite;
+    border: 3px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.destino2 {
+    background-color: cadetblue;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.destino3 {
+    background-color: greenyellow;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.destino4 {
+    background-color: gainsboro;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.destino5 {
+    background-color: lightskyblue;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.gastronomia {
+    background-color: pink;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.sitio-famoso {
+    background-color: lightgreen;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
+.actividades {
+    background-color: purple;
+    border: 5px solid black;
+    padding: 20px;
+    margin: 20px;
+}
